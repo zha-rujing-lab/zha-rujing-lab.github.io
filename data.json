@@ -1,7 +1,7 @@
 {
  "meta": {
-  "lastUpdated": "2026-11-11",
-  "dataVersion": 35
+  "lastUpdated": "2026-11-15",
+  "dataVersion": 36
  },
  "brand": {
   "slogan_zh": "以中医智慧，解心灵之结",
@@ -445,6 +445,16 @@
    "research_zh": "手机成瘾者对手机线索的注意偏向及耳穴干预效果：一项 ERP 研究",
    "research_en": "Attentional bias to phone-related cues in smartphone addiction and the effects of auricular acupoint stimulation: an ERP study",
    "photo": "images/members/yao-jincheng.jpg",
+   "grade": "2026"
+  },
+  {
+   "name": "郑文博",
+   "name_en": "Wenbo Zheng",
+   "role_zh": "本科生",
+   "role_en": "Undergraduate",
+   "research_zh": "大脑深部核团丘脑的核心作用",
+   "research_en": "The core role of the thalamus as a deep brain nucleus",
+   "photo": "images/members/zheng-wenbo.jpg",
    "grade": "2026"
   },
   {
