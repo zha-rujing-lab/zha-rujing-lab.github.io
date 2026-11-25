@@ -1,7 +1,7 @@
 {
  "meta": {
-  "lastUpdated": "2026-11-15",
-  "dataVersion": 36
+  "lastUpdated": "2026-11-25",
+  "dataVersion": 39
  },
  "brand": {
   "slogan_zh": "以中医智慧，解心灵之结",
@@ -448,6 +448,16 @@
    "grade": "2026"
   },
   {
+   "name": "于正春",
+   "name_en": "Zhengchun Yu",
+   "role_zh": "本科生",
+   "role_en": "Undergraduate",
+   "research_zh": "通过蓝光过滤眼镜降低手机屏幕使用所致损伤的效果及其神经机制",
+   "research_en": "Effects of blue-light filtering glasses on reducing screen-related harm from smartphone use and the underlying neural mechanisms",
+   "photo": "images/members/yu-zhengchun.jpg",
+   "grade": "2026"
+  },
+  {
    "name": "郑文博",
    "name_en": "Wenbo Zheng",
    "role_zh": "本科生",
@@ -742,6 +752,12 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-11",
+   "title_zh": "师生参加2026年弘道精神医学发展大会，关注脑机接口与神经调控的临床应用",
+   "title_en": "Faculty and students attended the 2026 Hongdao Mental Health Development Conference on brain-computer interfaces and neuromodulation in psychiatry",
+   "link": "https://rwxy.ahtcm.edu.cn/info/1129/30933.htm"
+  },
   {
    "date": "2026-10",
    "title_zh": "学术大会：聚焦“神经调控技术应用”，中国心理卫生协会神经调控与心理健康专业委员会专家作专题报告",
