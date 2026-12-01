@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-01",
-    "dataVersion": 6
+    "lastUpdated": "2026-12-02",
+    "dataVersion": 41
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -32,8 +32,8 @@
     "name_en": "Rujing Zha",
     "title_zh": "校聘教授 · 硕士生导师",
     "title_en": "Professor · Master Supervisor",
-    "bio_zh": "查汝晶，博士，校聘教授，硕士生导师，入选省高层次人才项目。安徽中医药大学人文与国际教育交流学院学科与科研秘书，中国心理卫生协会神经调控与心理健康专业委员会总干事，亚洲物质滥用研究会心理治疗专委会副秘书长，中国药物滥用防治协会行为成瘾专委会常委，安徽省社科界青年学人导师，安徽省心理卫生协会认知行为治疗专委会常委，Discover Psychology、Discover Mental Health、PLOS Mental Health 编辑，安徽省心理健康教育学会理事。\n\n迄今以第一/通讯作者在 Molecular Psychiatry、Computers in Human Behavior、Journal of Behavioral Addictions、NeuroImage 等国际知名期刊发表 SCI/SSCI 论文 11 篇（其中中科院一区/Top 8 篇）。\n\n目前主持国家自然科学基金、教育部人文社会科学研究基金等多项科研项目。主要讲授《大学生心理健康教育》《网络心理学》《神经刺激技术与调控》《高级心理统计》等课程。指导研究生、本科生获国家奖学金，指导研究生获全国应用心理专业学位研究生实践技能大赛二等奖、安徽省中医药文化研究会学术年会论文一等奖、安徽省应用心理专业硕士技能竞赛特等奖，指导本科生获安徽省心理卫生协会学术年会应用心理案例赛道三等奖。",
-    "bio_en": "Rujing Zha, PhD, Professor and Master's supervisor at the School of Humanities and International Education Exchange, Anhui University of Chinese Medicine; selected for the Anhui provincial high-level talent program. Academic secretary for discipline and research of the School. Secretary-General of the Neuromodulation and Mental Health Committee, Chinese Mental Health Association; Deputy Secretary-General of the Psychotherapy Committee, Asian Association for Substance Abuse Research; Standing Member of the Behavioral Addiction Committee, Chinese Association of Drug Abuse Prevention and Treatment; editorial board member of Discover Psychology, Discover Mental Health and PLOS Mental Health.\n\n As first or corresponding author, 11 SCI/SSCI papers have been published in journals including Molecular Psychiatry, Computers in Human Behavior, Journal of Behavioral Addictions and NeuroImage (8 in CAS Q1/Top). Current PI of projects funded by the National Natural Science Foundation of China and the Ministry of Education.\n\n Teaches Mental Health Education for College Students, Cyberpsychology, Neurostimulation Technology and Modulation, and Advanced Psychological Statistics. Supervised students have received national scholarships and multiple national and provincial research awards.",
+    "bio_zh": "查汝晶，博士，校聘教授，硕士生导师，入选省高层次人才项目。安徽中医药大学心理学系副主任，人文与国际教育交流学院学科与科研秘书，中国心理卫生协会神经调控与心理健康专业委员会总干事，亚洲物质滥用研究会心理治疗专委会副秘书长，中国药物滥用防治协会行为成瘾专委会常委，安徽省社科界青年学人导师，安徽省心理卫生协会认知行为治疗专委会常委，Discover Psychology、Discover Mental Health、PLOS Mental Health 编辑，安徽省心理健康教育学会理事。\n\n迄今以第一/通讯作者在 Molecular Psychiatry、Computers in Human Behavior、Journal of Behavioral Addictions、NeuroImage 等国际知名期刊发表 SCI/SSCI 论文 11 篇（其中中科院一区/Top 8 篇）。\n\n目前主持国家自然科学基金、教育部人文社会科学研究基金等多项科研项目。主要讲授《大学生心理健康教育》《网络心理学》《神经刺激技术与调控》《高级心理统计》等课程。指导研究生、本科生获国家奖学金，指导研究生获全国应用心理专业学位研究生实践技能大赛二等奖、安徽省中医药文化研究会学术年会论文一等奖、安徽省应用心理专业硕士技能竞赛特等奖，指导本科生获安徽省心理卫生协会学术年会应用心理案例赛道三等奖。",
+    "bio_en": "Rujing Zha, PhD, Professor and Master's supervisor at the School of Humanities and International Education Exchange, Anhui University of Chinese Medicine; selected for the Anhui provincial high-level talent program. Deputy Director of the Department of Psychology, Anhui University of Chinese Medicine; Academic secretary for discipline and research of the School. Secretary-General of the Neuromodulation and Mental Health Committee, Chinese Mental Health Association; Deputy Secretary-General of the Psychotherapy Committee, Asian Association for Substance Abuse Research; Standing Member of the Behavioral Addiction Committee, Chinese Association of Drug Abuse Prevention and Treatment; editorial board member of Discover Psychology, Discover Mental Health and PLOS Mental Health.\n\n As first or corresponding author, 11 SCI/SSCI papers have been published in journals including Molecular Psychiatry, Computers in Human Behavior, Journal of Behavioral Addictions and NeuroImage (8 in CAS Q1/Top). Current PI of projects funded by the National Natural Science Foundation of China and the Ministry of Education.\n\n Teaches Mental Health Education for College Students, Cyberpsychology, Neurostimulation Technology and Modulation, and Advanced Psychological Statistics. Supervised students have received national scholarships and multiple national and provincial research awards.",
     "tags_zh": [
       "硕士生导师",
       "中医心理物理干预",
@@ -91,6 +91,13 @@
       "bg_en": "Exploring how TCM transcutaneous auricular vagus nerve stimulation (taVNS) combined with psychophysical interventions modulates addiction, ADHD, and other psychiatric disorders.",
       "s_zh": "为精神类疾病提供无创、可及的中西医结合干预新路径。",
       "s_en": "Non-invasive integrative interventions for psychiatric disorders."
+    },
+    {
+      "icon": "🤖",
+      "bg_zh": "运用实验心理学、神经科学与人工智能技术，融合脑电、神经影像与行为大数据，揭示成瘾、情绪与冲动控制的神经机制及其个体差异，并发展可落地的精准评估与干预方案。",
+      "bg_en": "Integrating experimental psychology, neuroscience and artificial intelligence with EEG, neuroimaging and behavioural big data, this research uncovers the neural mechanisms and individual differences underlying addiction, emotion and impulse control, and develops deployable precision assessment and intervention.",
+      "s_zh": "推动心理学、神经科学与人工智能的交叉融合，让精神障碍的评估与干预从群体平均走向个体精准。",
+      "s_en": "Bridging psychology, neuroscience and AI to move psychiatric assessment and intervention from group averages to individual precision."
     }
   ],
   "members": [
@@ -99,8 +106,385 @@
       "name_en": "Rujing Zha",
       "role_zh": "导师",
       "role_en": "Mentor / PI",
-      "research_zh": "1. 中医经皮耳穴迷走神经刺激结合心理物理干预对成瘾、ADHD 等精神类疾病的调控作用；2. 运用实验心理学与神经科学技术揭示中医针灸理论对情绪、冲动控制、语言功能的影响机制。",
-      "research_en": "1. taVNS combined with psychophysical intervention for addiction and ADHD; 2. Experimental psychology and neuroscience approaches to TCM acupuncture effects on emotion, impulse control and language."
+      "research_zh": "1. 中医经皮耳穴迷走神经刺激结合心理物理干预对成瘾、ADHD 等精神类疾病的调控作用；2. 运用实验心理学与神经科学技术揭示中医针灸理论对情绪、冲动控制、语言功能的影响机制",
+      "research_en": "1. taVNS combined with psychophysical intervention for addiction and ADHD; 2. Experimental psychology and neuroscience approaches to TCM acupuncture effects on emotion, impulse control and language",
+      "photo": "images/members/zha-rujing.jpg"
+    },
+    {
+      "name": "俞宇菲",
+      "name_en": "Yufei Yu",
+      "role_zh": "研究生",
+      "role_en": "Graduate Student",
+      "research_zh": "神经刺激、咨询心理学",
+      "research_en": "Neurostimulation, Counseling Psychology",
+      "photo": "images/members/yu-yufei.jpg"
+    },
+    {
+      "name": "许卓恒",
+      "name_en": "Zhuoheng Xu",
+      "role_zh": "研究生",
+      "role_en": "Graduate Student",
+      "research_zh": "认知神经科学（成瘾方向）",
+      "research_en": "Cognitive Neuroscience (Addiction)",
+      "photo": "images/members/xu-zhuoheng.jpg"
+    },
+    {
+      "name": "刘聪",
+      "name_en": "Cong Liu",
+      "role_zh": "研究生",
+      "role_en": "Graduate Student",
+      "research_zh": "中医文化学",
+      "research_en": "TCM Culture",
+      "photo": "images/members/liu-cong.jpg"
+    },
+    {
+      "name": "刘沁馨",
+      "name_en": "Qinxin Liu",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "神经反馈、taVNS 神经调控",
+      "research_en": "Neurofeedback, taVNS neuromodulation",
+      "photo": "images/members/liu-qinxin.jpg",
+      "grade": "2023"
+    },
+    {
+      "name": "毕司晨",
+      "name_en": "Sichen Bi",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "应用心理学",
+      "research_en": "Applied Psychology",
+      "photo": "images/members/bi-sichen.jpg",
+      "grade": "2024"
+    },
+    {
+      "name": "李欣悦",
+      "name_en": "Xinyue Li",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "电针干预肥胖患者的临床疗效评价及基于 rs-fMRI 的中枢机制研究",
+      "research_en": "Clinical efficacy of electroacupuncture for obesity and its central mechanisms (rs-fMRI)",
+      "photo": "images/members/li-xinyue.jpg",
+      "grade": "2024"
+    },
+    {
+      "name": "唐晓艳",
+      "name_en": "Xiaoyan Tang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "网络及物质成瘾、神经调控及脑刺激",
+      "research_en": "Internet and substance addiction, neuromodulation and brain stimulation",
+      "photo": "images/members/tang-xiaoyan.jpg",
+      "grade": "2024"
+    },
+    {
+      "name": "叶子菡",
+      "name_en": "Zihan Ye",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "艺术干预下青少年无活力感与情绪冲动的变化及对学业成绩的作用机制",
+      "research_en": "Effects of art-based intervention on adolescents' sense of vitality and emotional impulsivity, and the mechanisms underlying academic performance",
+      "photo": "images/members/ye-zihan.jpg",
+      "grade": "2024"
+    },
+    {
+      "name": "岳佳鹭",
+      "name_en": "Jialu Yue",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "经皮耳穴迷走神经刺激联合叙事疗法干预网络游戏成瘾；右侧额下回岛盖部功能连接异常：探究过度网络游戏中的潜在保护性神经机制",
+      "research_en": "taVNS combined with narrative therapy for internet gaming disorder; right inferior frontal operculum connectivity abnormalities as a potential protective mechanism",
+      "photo": "images/members/yue-jialu.jpg",
+      "grade": "2024"
+    },
+    {
+      "name": "张家慧",
+      "name_en": "Jiahui Zhang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "中医耳穴刺激联合神经调控干预多动症，主要探索联合方案的治疗效果与内在机制",
+      "research_en": "Auricular acupoint stimulation combined with neuromodulation for ADHD",
+      "photo": "images/members/zhang-jiahui.jpg",
+      "grade": "2024"
+    },
+    {
+      "name": "周心如",
+      "name_en": "Xinru Zhou",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "聚焦网络游戏成瘾，开展经皮耳穴迷走神经刺激联合叙事疗法干预研究，运用人工智能挖掘耳穴刺激调控成瘾情志的神经机制",
+      "research_en": "Internet gaming disorder: taVNS combined with narrative therapy; AI-driven neural mechanisms of auricular stimulation",
+      "photo": "images/members/zhou-xinru.jpg",
+      "grade": "2024"
+    },
+    {
+      "name": "柏广瑞",
+      "name_en": "Guangrui Bai",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "行为成瘾的神经影像机制研究",
+      "research_en": "Neuroimaging mechanisms of behavioral addiction",
+      "photo": "images/members/bai-guangrui.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "程子皓",
+      "name_en": "Zihao Cheng",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "认知神经科学；情绪障碍与行为成瘾的共病机制及神经调控干预",
+      "research_en": "Cognitive neuroscience; comorbid mechanisms of mood disorders and behavioral addiction, and neuromodulation intervention",
+      "photo": "images/members/cheng-zihao.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "戴永皓",
+      "name_en": "Yonghao Dai",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "应用心理学",
+      "research_en": "Applied Psychology",
+      "photo": "images/members/dai-yonghao.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "董雨辰",
+      "name_en": "Yuchen Dong",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "经皮耳穴迷走神经刺激联合时间干涉经颅交流电刺激干预注意力缺陷障碍执行能力的研究",
+      "research_en": "taVNS combined with temporal-interference tACS (TI-tACS) for executive function in ADHD",
+      "photo": "images/members/dong-yuchen.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "侯天乐",
+      "name_en": "Tianle Hou",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "丘脑对调节公平感控制作用",
+      "research_en": "Thalamic regulation of fairness perception and control",
+      "photo": "images/members/hou-tianle.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "黄玉冰",
+      "name_en": "Yubing Huang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "应用心理学",
+      "research_en": "Applied Psychology",
+      "photo": "images/members/huang-yubing.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "刘科研",
+      "name_en": "Keyan Liu",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "艺术干预下青少年无活力感与情绪冲动的变化及对学业成绩的作用机制",
+      "research_en": "Effects of art-based intervention on adolescents' sense of vitality and emotional impulsivity, and the mechanisms underlying academic performance",
+      "photo": "images/members/liu-keyan.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "任毓澜",
+      "name_en": "Yulan Ren",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "校园背景下微表情识别能力与人际信任水平的关系",
+      "research_en": "Micro-expression recognition ability and interpersonal trust in campus settings",
+      "photo": "images/members/ren-yulan.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "邵嘉欣",
+      "name_en": "Jiaxin Shao",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "依恋、情绪调节与心理咨询；关注早期经历、情绪特点如何影响情感偏好、执念与内心冲突",
+      "research_en": "Attachment, emotion regulation and counseling psychology; how early experiences and emotional traits shape affective preferences, preoccupation and inner conflict",
+      "photo": "images/members/shao-jiaxin.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "沈瑞琪",
+      "name_en": "Ruiqi Shen",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "验证经皮耳迷走神经刺激（taVNS）联合时间干涉经颅交流电刺激（TI-tACS）靶向调控背侧前扣带回-前额叶-伏隔核（dACC-PFC-NAcc）环路对改善 ADHD 儿童核心症状（注意力不集中、冲动控制困难、多动行为）及执行功能缺陷的有效性与安全性",
+      "research_en": "Validating the efficacy and safety of taVNS combined with TI-tACS targeting the dorsal anterior cingulate-prefrontal-nucleus accumbens (dACC-PFC-NAcc) circuit in improving core ADHD symptoms (inattention, impulse-control difficulty, hyperactivity) and executive-function deficits in children",
+      "photo": "images/members/shen-ruiqi.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "孙安祥",
+      "name_en": "Anxiang Sun",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "鼻喷催产素调节情绪—控制环路的功能连接优化抑制控制能力研究",
+      "research_en": "Intranasal oxytocin modulating emotion–control circuit connectivity to optimize inhibitory control",
+      "photo": "images/members/sun-anxiang.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "陶娅婷",
+      "name_en": "Yating Tao",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "情绪、社会认知神经科学 ＆ 消费、用户体验神经科学",
+      "research_en": "Emotion and Social Cognitive Neuroscience ＆ Consumer and User Experience Neuroscience",
+      "photo": "images/members/tao-yating.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "田启鑫",
+      "name_en": "Qixin Tian",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "鼻喷催产素调节情绪—控制环路的功能连接优化抑制控制能力研究；耳穴刺激和双靶点深部脑调控提升网络游戏成瘾者自控能力的机制与应用研究",
+      "research_en": "Intranasal oxytocin modulating emotion–control circuit connectivity to optimize inhibitory control; auricular stimulation and dual-target deep-brain neuromodulation for self-control in internet gaming disorder",
+      "photo": "images/members/tian-qixin.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "王甫乐张",
+      "name_en": "Fulezhang Wang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "脑电波研究",
+      "research_en": "EEG research",
+      "photo": "images/members/wang-fulezhang.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "王浩宇",
+      "name_en": "Haoyu Wang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "青少年情绪干预",
+      "research_en": "Adolescent emotional intervention",
+      "photo": "images/members/wang-haoyu.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "王雨宣",
+      "name_en": "Yuxuan Wang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "电针干预肥胖患者的临床疗效评价及基于 rs-fMRI 的中枢机制研究",
+      "research_en": "Clinical efficacy of electroacupuncture for obesity and its central mechanisms (rs-fMRI)",
+      "photo": "images/members/wang-yuxuan.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "徐博乐",
+      "name_en": "Bole Xu",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "脑机接口驱动下个体化抑郁动态监测的耳穴神经调控方案构建",
+      "research_en": "BCI-driven individualized dynamic monitoring of depression and construction of an auricular neuromodulation protocol",
+      "photo": "images/members/xu-bole.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "杨帅",
+      "name_en": "Shuai Yang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "耳穴刺激和双靶点深部脑调控提升网络游戏成瘾者自控能力的机制与应用研究",
+      "research_en": "Auricular stimulation and dual-target deep-brain neuromodulation for improving self-control in internet gaming disorder",
+      "photo": "images/members/yang-shuai.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "喻云燕",
+      "name_en": "Yunyan Yu",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "应用心理学",
+      "research_en": "Applied Psychology",
+      "photo": "images/members/yu-yunyan.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "张衡",
+      "name_en": "Heng Zhang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "无创神经调控干预精神心理障碍及其脑功能影像机制",
+      "research_en": "Non-invasive neuromodulation for psychiatric disorders and its brain imaging mechanisms",
+      "photo": "images/members/zhang-heng.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "周浩",
+      "name_en": "Hao Zhou",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "脑机接口驱动下个体化抑郁动态监测的耳穴神经调控方案构建",
+      "research_en": "BCI-driven individualized dynamic monitoring of depression and construction of an auricular neuromodulation protocol",
+      "photo": "images/members/zhou-hao.jpg",
+      "grade": "2025"
+    },
+    {
+      "name": "郭爱琳",
+      "name_en": "Ailin Guo",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "经皮耳穴迷走神经刺激联合时间干涉经颅交流电刺激干预注意力缺陷障碍执行能力的研究",
+      "research_en": "taVNS combined with temporal-interference tACS (TI-tACS) for executive function in ADHD",
+      "photo": "images/members/guo-ailin.jpg",
+      "grade": "2026"
+    },
+    {
+      "name": "宋振涛",
+      "name_en": "Zhentao Song",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "侦查心理学；犯罪心理学",
+      "research_en": "Investigative Psychology; Criminal Psychology",
+      "photo": "images/members/song-zhentao.jpg",
+      "grade": "2026"
+    },
+    {
+      "name": "姚锦程",
+      "name_en": "Jincheng Yao",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "手机成瘾者对手机线索的注意偏向及耳穴干预效果：一项 ERP 研究",
+      "research_en": "Attentional bias to phone-related cues in smartphone addiction and the effects of auricular acupoint stimulation: an ERP study",
+      "photo": "images/members/yao-jincheng.jpg",
+      "grade": "2026"
+    },
+    {
+      "name": "于正春",
+      "name_en": "Zhengchun Yu",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "通过蓝光过滤眼镜降低手机屏幕使用所致损伤的效果及其神经机制",
+      "research_en": "Effects of blue-light filtering glasses on reducing screen-related harm from smartphone use and the underlying neural mechanisms",
+      "photo": "images/members/yu-zhengchun.jpg",
+      "grade": "2026"
+    },
+    {
+      "name": "郑文博",
+      "name_en": "Wenbo Zheng",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "大脑深部核团丘脑的核心作用",
+      "research_en": "The core role of the thalamus as a deep brain nucleus",
+      "photo": "images/members/zheng-wenbo.jpg",
+      "grade": "2026"
+    },
+    {
+      "name": "贾旭",
+      "name_en": "Xu Jia",
+      "role_zh": "已毕业学生 · 北京师范大学",
+      "role_en": "Alumni · Beijing Normal University",
+      "research_zh": "自我同情、网络游戏成瘾、功能磁共振成像、AI 赋能的数字化心理干预",
+      "research_en": "Self-compassion, Internet gaming disorder, fMRI, AI-empowered digital psychological intervention",
+      "photo": "images/members/jia-xu.jpg"
     },
     {
       "name": "欢迎加入",
@@ -275,10 +659,10 @@
     {
       "authors": "Chen Y., Wei Z.*, Ren J., ... Zha R., Zhang X.*",
       "title": "Individualised dynamic brain states in autism spectrum disorder: Candidate dynamic-state correlates of symptom variation and exploratory subgroup differences",
-      "title_en": "Individualised dynamic brain states in ASD",
+      "title_en": "Individualised dynamic brain states in autism spectrum disorder: Candidate dynamic-state correlates of symptom variation and exploratory subgroup differences",
       "journal": "General Psychiatry, 2026",
       "tag": "SCI",
-      "link": "https://doi.org/10.1002/gps3.70072"
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/gps3.70072"
     },
     {
       "authors": "Lin Z.#, Zheng H.#, Zha R.#, ... Lv X.*, Zhong H.*",
@@ -387,6 +771,18 @@
   ],
   "news": [
     {
+      "date": "2026-11",
+      "title_zh": "师生参加2026年弘道精神医学发展大会，关注脑机接口与神经调控的临床应用",
+      "title_en": "Faculty and students attended the 2026 Hongdao Mental Health Development Conference on brain-computer interfaces and neuromodulation in psychiatry",
+      "link": "https://rwxy.ahtcm.edu.cn/info/1129/30933.htm"
+    },
+    {
+      "date": "2026-10",
+      "title_zh": "学术大会：聚焦“神经调控技术应用”，中国心理卫生协会神经调控与心理健康专业委员会专家作专题报告",
+      "title_en": "Academic Conference on Neuromodulation: experts of the Neuromodulation and Mental Health Committee (Chinese Mental Health Association) delivered thematic reports",
+      "link": "https://mp.weixin.qq.com/s/LFYD9l7pxd0GDA4P95S50g"
+    },
+    {
       "date": "2026-09",
       "title_zh": "医学人文论坛第101期：师生分享心理与行为成瘾交叉领域研究进展",
       "title_en": "Humanities Forum (No.101): faculty and students share research on the intersection of psychology and behavioral addiction",
@@ -426,8 +822,8 @@
   "join": {
     "slots_zh": "带教应用心理，中医，针灸推拿，药学，医学影像学等相关专业研究生。",
     "slots_en": "Supervises graduate students in Applied Psychology, TCM, Acupuncture and Tuina, Pharmacy, Medical Imaging and related fields.",
-    "req_zh": "欢迎对心理，神经科学，精神病机制，神经调控脑机接口，中医心理干预感兴趣的本科生加入课题组和报考课题组研究生。",
-    "req_en": "Undergraduates interested in psychology, neuroscience, psychiatric mechanisms, neuromodulation and brain-computer interfaces, and TCM psychological intervention are welcome to join the lab or apply for graduate study.",
+    "req_zh": "欢迎对心理，神经科学，精神病机制，神经调控脑机接口，人工智能，中医心理干预感兴趣的本科生加入课题组和报考课题组研究生。",
+    "req_en": "Undergraduates interested in psychology, neuroscience, psychiatric mechanisms, neuromodulation and brain-computer interfaces, artificial intelligence, and TCM psychological intervention are welcome to join the lab or apply for graduate study.",
     "process_zh": "邮件发送简历与研究兴趣 → 初步面谈 → 进组培养",
     "process_en": "Email your CV and research interests → Initial interview → Join the lab"
   },
@@ -492,11 +888,18 @@
       "group_en": "Honors & Awards",
       "items": [
         {
-          "date": "2026.09",
-          "who": "刘沁馨",
-          "who_en": "Qinxin Liu",
-          "what_zh": "推免至华东师范大学",
-          "what_en": "Recommended for postgraduate admission to East China Normal University"
+          "date": "2026.10",
+          "who": "王甫乐张",
+          "who_en": "Fulezhang Wang",
+          "what_zh": "“国元证券”社会性奖学金",
+          "what_en": "Guoyuan Securities Social Scholarship"
+        },
+        {
+          "date": "2026.10",
+          "who": "王甫乐张",
+          "who_en": "Fulezhang Wang",
+          "what_zh": "外研社杯“四新”大赛 省级赛 铜奖",
+          "what_en": "Bronze Award, Provincial Level, FLTRP Cup (Four-New Track) Competition"
         },
         {
           "date": "2026.09",
@@ -504,6 +907,13 @@
           "who_en": "Qinxin Liu",
           "what_zh": "国家奖学金",
           "what_en": "National Scholarship"
+        },
+        {
+          "date": "2026.09",
+          "who": "刘沁馨",
+          "who_en": "Qinxin Liu",
+          "what_zh": "推免至华东师范大学",
+          "what_en": "Recommended for postgraduate admission to East China Normal University"
         },
         {
           "date": "2026.09",
@@ -548,6 +958,20 @@
           "what_en": "Best Graduate Student Paper Award, Third Prize, AASAR"
         },
         {
+          "date": "2026.06",
+          "who": "王甫乐张",
+          "who_en": "Fulezhang Wang",
+          "what_zh": "中国国际大学生创新大赛 校级赛 金奖",
+          "what_en": "Gold Award, University Level, China International College Students’ Innovation Competition"
+        },
+        {
+          "date": "2026.06",
+          "who": "王甫乐张",
+          "who_en": "Fulezhang Wang",
+          "what_zh": "安徽中医药大学 2026 年“挑战杯”大学生创业计划竞赛 校级银奖",
+          "what_en": "Silver Award, University Level, 2026 “Challenge Cup” College Students’ Entrepreneurship Plan Competition, Anhui University of Chinese Medicine"
+        },
+        {
           "date": "2026.05",
           "who": "俞宇菲",
           "who_en": "Yufei Yu",
@@ -565,29 +989,22 @@
           "date": "2026",
           "who": "俞宇菲",
           "who_en": "Yufei Yu",
-          "what_zh": "安徽中医药大学研究生国际学术交流活动资助",
-          "what_en": "AHTCM grant for graduate international academic exchange"
-        },
-        {
-          "date": "2026",
-          "who": "俞宇菲",
-          "who_en": "Yufei Yu",
           "what_zh": "第二届安徽省应用心理专业硕士技能竞赛 研究生应用心理方案/产品设计分赛 特等奖",
           "what_en": "Grand Prize, 2nd Anhui Professional Master's Skills Competition in Applied Psychology"
         },
         {
           "date": "2026",
-          "who": "刘沁馨、毕司晨、程子皓、唐晓艳、李欣悦",
-          "who_en": "Qinxin Liu, Sichen Bi, Zihao Cheng, Xiaoyan Tang, Xinyue Li",
-          "what_zh": "第三届安徽省高校心理学专业本科生创新创业论坛“本科生心理学产品设计”分论坛 三等奖",
-          "what_en": "Third Prize, 3rd Anhui Undergraduate Psychology Innovation Forum"
+          "who": "刘沁馨 等",
+          "who_en": "Qinxin Liu et al.",
+          "what_zh": "安徽中医药大学“挑战杯”大学生创业计划大赛 院赛一等奖",
+          "what_en": "First Prize, AHTCM 'Challenge Cup' Entrepreneurship Competition"
         },
         {
           "date": "2026",
-          "who": "孙思语",
-          "who_en": "Siyu Sun",
-          "what_zh": "第三届安徽省高校心理学专业本科生创新创业论坛“本科生心理学实验设计”分论坛 三等奖",
-          "what_en": "Third Prize, 3rd Anhui Undergraduate Psychology Innovation Forum"
+          "who": "俞宇菲 等",
+          "who_en": "Yufei Yu et al.",
+          "what_zh": "安徽中医药大学“挑战杯”大学生创业计划大赛 院赛一等奖",
+          "what_en": "First Prize, AHTCM 'Challenge Cup' Entrepreneurship Competition"
         },
         {
           "date": "2026",
@@ -605,24 +1022,31 @@
         },
         {
           "date": "2026",
-          "who": "刘沁馨 等",
-          "who_en": "Qinxin Liu et al.",
-          "what_zh": "安徽中医药大学“挑战杯”大学生创业计划大赛 院赛一等奖",
-          "what_en": "First Prize, AHTCM 'Challenge Cup' Entrepreneurship Competition"
+          "who": "刘沁馨、毕司晨、程子皓、唐晓艳、李欣悦",
+          "who_en": "Qinxin Liu, Sichen Bi, Zihao Cheng, Xiaoyan Tang, Xinyue Li",
+          "what_zh": "第三届安徽省高校心理学专业本科生创新创业论坛“本科生心理学产品设计”分论坛 三等奖",
+          "what_en": "Third Prize, 3rd Anhui Undergraduate Psychology Innovation Forum"
         },
         {
           "date": "2026",
-          "who": "俞宇菲 等",
-          "who_en": "Yufei Yu et al.",
-          "what_zh": "安徽中医药大学“挑战杯”大学生创业计划大赛 院赛一等奖",
-          "what_en": "First Prize, AHTCM 'Challenge Cup' Entrepreneurship Competition"
+          "who": "孙思语",
+          "who_en": "Siyu Sun",
+          "what_zh": "第三届安徽省高校心理学专业本科生创新创业论坛“本科生心理学实验设计”分论坛 三等奖",
+          "what_en": "Third Prize, 3rd Anhui Undergraduate Psychology Innovation Forum"
+        },
+        {
+          "date": "2026",
+          "who": "俞宇菲",
+          "who_en": "Yufei Yu",
+          "what_zh": "安徽中医药大学研究生国际学术交流活动资助",
+          "what_en": "AHTCM grant for graduate international academic exchange"
         },
         {
           "date": "2025",
-          "who": "王静怡、周心如、焦智麟",
-          "who_en": "Jingyi Wang, Xinru Zhou, Zhilin Jiao",
-          "what_zh": "安徽省心理卫生协会学术年会心理科普微课与实践技能大赛 应用心理案例赛道三等奖",
-          "what_en": "Third Prize, Anhui Mental Health Association Annual Meeting"
+          "who": "俞宇菲",
+          "who_en": "Yufei Yu",
+          "what_zh": "安徽省中医药文化研究会学术年会论文 一等奖",
+          "what_en": "First Prize, Annual Meeting Paper Award, Anhui Association for TCM Culture Research"
         },
         {
           "date": "2025",
@@ -634,10 +1058,10 @@
         },
         {
           "date": "2025",
-          "who": "俞宇菲",
-          "who_en": "Yufei Yu",
-          "what_zh": "安徽省中医药文化研究会学术年会论文 一等奖",
-          "what_en": "First Prize, Annual Meeting Paper Award, Anhui Association for TCM Culture Research"
+          "who": "王静怡、周心如、焦智麟",
+          "who_en": "Jingyi Wang, Xinru Zhou, Zhilin Jiao",
+          "what_zh": "安徽省心理卫生协会学术年会心理科普微课与实践技能大赛 应用心理案例赛道三等奖",
+          "what_en": "Third Prize, Anhui Mental Health Association Annual Meeting"
         }
       ]
     },
@@ -647,10 +1071,10 @@
       "items": [
         {
           "date": "2026.08",
-          "who": "岳佳鹭",
-          "who_en": "Jialu Yue",
-          "what_zh": "第11届国际行为成瘾大会（ICBA，伊斯坦布尔）口头报告：Abnormal Functional Connectivity of the Right Inferior Frontal Gyrus Operculum: Exploring the Protective Neural Mechanisms in Excessive Online Gaming",
-          "what_en": "Oral presentation, the 11th International Conference on Behavioral Addictions (ICBA, Istanbul): Abnormal Functional Connectivity of the Right Inferior Frontal Gyrus Operculum — Exploring the Protective Neural Mechanisms in Excessive Online Gaming"
+          "who": "毕司晨",
+          "who_en": "Sichen Bi",
+          "what_zh": "第11届国际行为成瘾大会（ICBA，伊斯坦布尔）口头报告：Enhanced Inferior Frontal Gyrus Triangular Part Function as a Potential Protective Neural Marker in Heavy Internet Gamers Who Are Non-Dependent: An fMRI Neural Decoding Study",
+          "what_en": "Oral presentation, the 11th International Conference on Behavioral Addictions (ICBA, Istanbul): Enhanced Inferior Frontal Gyrus Triangular Part Function as a Potential Protective Neural Marker in Heavy Internet Gamers Who Are Non-Dependent — An fMRI Neural Decoding Study"
         },
         {
           "date": "2026.08",
@@ -661,10 +1085,10 @@
         },
         {
           "date": "2026.08",
-          "who": "毕司晨",
-          "who_en": "Sichen Bi",
-          "what_zh": "第11届国际行为成瘾大会（ICBA，伊斯坦布尔）口头报告：Enhanced Inferior Frontal Gyrus Triangular Part Function as a Potential Protective Neural Marker in Heavy Internet Gamers Who Are Non-Dependent: An fMRI Neural Decoding Study",
-          "what_en": "Oral presentation, the 11th International Conference on Behavioral Addictions (ICBA, Istanbul): Enhanced Inferior Frontal Gyrus Triangular Part Function as a Potential Protective Neural Marker in Heavy Internet Gamers Who Are Non-Dependent — An fMRI Neural Decoding Study"
+          "who": "岳佳鹭",
+          "who_en": "Jialu Yue",
+          "what_zh": "第11届国际行为成瘾大会（ICBA，伊斯坦布尔）口头报告：Abnormal Functional Connectivity of the Right Inferior Frontal Gyrus Operculum: Exploring the Protective Neural Mechanisms in Excessive Online Gaming",
+          "what_en": "Oral presentation, the 11th International Conference on Behavioral Addictions (ICBA, Istanbul): Abnormal Functional Connectivity of the Right Inferior Frontal Gyrus Operculum — Exploring the Protective Neural Mechanisms in Excessive Online Gaming"
         },
         {
           "date": "2026.07",
@@ -672,6 +1096,20 @@
           "who_en": "Sichen Bi",
           "what_zh": "亚洲药物滥用研究与成瘾行为防治学会成瘾心理治疗与神经调控专业委员会学术年会（合肥）口头报告：右侧额下回三角部功能增强作为非成瘾性重度游戏玩家的潜在保护性神经标记：一项 fMRI 神经解码研究",
           "what_en": "Oral presentation, Annual Meeting of the Addiction Psychotherapy and Neuromodulation Committee, Asian Association for Substance Abuse Research (Hefei): Enhanced right inferior frontal gyrus triangular part function as a protective neural marker in non-dependent heavy gamers — an fMRI neural decoding study"
+        },
+        {
+          "date": "2026.07",
+          "who": "孙思语",
+          "who_en": "Siyu Sun",
+          "what_zh": "亚洲药物滥用研究与成瘾行为防治学会成瘾心理治疗与神经调控专业委员会学术年会（合肥）口头报告：Impaired Subgenual Anterior Cingulate Cortex–Nucleus Accumbens Connectivity During Risk-Based Decisions in Internet Gaming Disorder",
+          "what_en": "Oral presentation, Annual Meeting of the Addiction Psychotherapy and Neuromodulation Committee, Asian Association for Substance Abuse Research (Hefei): Impaired Subgenual Anterior Cingulate Cortex–Nucleus Accumbens Connectivity During Risk-Based Decisions in Internet Gaming Disorder"
+        },
+        {
+          "date": "2026.07",
+          "who": "唐晓艳",
+          "who_en": "Xiaoyan Tang",
+          "what_zh": "亚洲药物滥用研究与成瘾行为防治学会成瘾心理治疗与神经调控专业委员会学术年会（合肥）口头报告：Altered Resting-State Functional Connectivity Between the Subgenual Anterior Cingulate and Nucleus Accumbens Underlying Impulsivity in Internet Gaming Disorder",
+          "what_en": "Oral presentation, Annual Meeting of the Addiction Psychotherapy and Neuromodulation Committee, Asian Association for Substance Abuse Research (Hefei): Altered Resting-State Functional Connectivity Between the Subgenual Anterior Cingulate and Nucleus Accumbens Underlying Impulsivity in Internet Gaming Disorder"
         },
         {
           "date": "2026.07",
@@ -686,20 +1124,6 @@
           "who_en": "Yufei Yu",
           "what_zh": "亚洲药物滥用研究与成瘾行为防治学会成瘾心理治疗与神经调控专业委员会学术年会（合肥）口头报告：Altered Orbitofrontal Cortex Connectivity: A Neural Basis of Internet Gaming Disorder",
           "what_en": "Oral presentation, Annual Meeting of the Addiction Psychotherapy and Neuromodulation Committee, Asian Association for Substance Abuse Research (Hefei): Altered Orbitofrontal Cortex Connectivity — A Neural Basis of Internet Gaming Disorder"
-        },
-        {
-          "date": "2026.07",
-          "who": "唐晓艳",
-          "who_en": "Xiaoyan Tang",
-          "what_zh": "亚洲药物滥用研究与成瘾行为防治学会成瘾心理治疗与神经调控专业委员会学术年会（合肥）口头报告：Altered Resting-State Functional Connectivity Between the Subgenual Anterior Cingulate and Nucleus Accumbens Underlying Impulsivity in Internet Gaming Disorder",
-          "what_en": "Oral presentation, Annual Meeting of the Addiction Psychotherapy and Neuromodulation Committee, Asian Association for Substance Abuse Research (Hefei): Altered Resting-State Functional Connectivity Between the Subgenual Anterior Cingulate and Nucleus Accumbens Underlying Impulsivity in Internet Gaming Disorder"
-        },
-        {
-          "date": "2026.07",
-          "who": "孙思语",
-          "who_en": "Siyu Sun",
-          "what_zh": "亚洲药物滥用研究与成瘾行为防治学会成瘾心理治疗与神经调控专业委员会学术年会（合肥）口头报告：Impaired Subgenual Anterior Cingulate Cortex–Nucleus Accumbens Connectivity During Risk-Based Decisions in Internet Gaming Disorder",
-          "what_en": "Oral presentation, Annual Meeting of the Addiction Psychotherapy and Neuromodulation Committee, Asian Association for Substance Abuse Research (Hefei): Impaired Subgenual Anterior Cingulate Cortex–Nucleus Accumbens Connectivity During Risk-Based Decisions in Internet Gaming Disorder"
         }
       ]
     },
@@ -725,6 +1149,13 @@
           "date": "2026.06",
           "who": "孙安祥",
           "who_en": "Anxiang Sun",
+          "what_zh": "省级大学生创新创业训练计划项目",
+          "what_en": "Provincial-level College Students' Innovation and Entrepreneurship Training Program"
+        },
+        {
+          "date": "2026.06",
+          "who": "王甫乐张",
+          "who_en": "Fulezhang Wang",
           "what_zh": "省级大学生创新创业训练计划项目",
           "what_en": "Provincial-level College Students' Innovation and Entrepreneurship Training Program"
         },
