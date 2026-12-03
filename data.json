@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-02",
-    "dataVersion": 41
+    "lastUpdated": "2026-12-03",
+    "dataVersion": 44
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -888,6 +888,13 @@
       "group_en": "Honors & Awards",
       "items": [
         {
+          "date": "2026.11",
+          "who": "孙思语",
+          "who_en": "Siyu Sun",
+          "what_zh": "“心智·健康”2026 年上海交通大学心理学院首届研究生学术论坛 三等奖",
+          "what_en": "Third Prize, First Graduate Academic Forum (\"Mind · Health 2026\"), School of Psychology, Shanghai Jiao Tong University"
+        },
+        {
           "date": "2026.10",
           "who": "王甫乐张",
           "who_en": "Fulezhang Wang",
@@ -921,6 +928,13 @@
           "who_en": "Yufei Yu",
           "what_zh": "国家奖学金",
           "what_en": "National Scholarship"
+        },
+        {
+          "date": "2026.07",
+          "who": "俞宇菲、张家慧、岳佳鹭、龚琦、王钰煊",
+          "who_en": "Yufei Yu, Jiahui Zhang, Jialu Yue, Qi Gong, Yuxuan Wang",
+          "what_zh": "第十六届全国大学生电子商务“创新、创意及创业”挑战赛安徽省省级选拔赛 一等奖",
+          "what_en": "First Prize, Anhui Provincial Selection, 16th National College Students' E-Commerce Innovation and Entrepreneurship Challenge"
         },
         {
           "date": "2026.07",
