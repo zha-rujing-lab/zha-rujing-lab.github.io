@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03",
-    "dataVersion": 44
+    "lastUpdated": "2026-12-07",
+    "dataVersion": 45
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -656,6 +656,14 @@
     }
   ],
   "pubs": [
+    {
+      "authors": "Bu F., Cheng L., Zha R.*",
+      "title": "基于 CiteSpace 的中医药文化教学研究热点与趋势可视化分析",
+      "title_en": "Visual Analysis of Research Hotspots and Trends in Traditional Chinese Medicine Culture Teaching Based on CiteSpace",
+      "journal": "卫生职业教育, 2026, 44(23): 99-103",
+      "tag": "中文期刊",
+      "link": "https://doi.org/10.20037/j.issn.1671-1246.2026.23.25"
+    },
     {
       "authors": "Chen Y., Wei Z.*, Ren J., Wang M., Fan C., Wen S., Lu X., Du Z., Gou H., Li G., Zha R., Song H., Zeng Q., Pan Q., Zhang X.*",
       "title": "Individualised dynamic brain states in autism spectrum disorder: Candidate dynamic-state correlates of symptom variation and exploratory subgroup differences",
