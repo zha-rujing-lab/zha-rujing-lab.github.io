@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-07",
-    "dataVersion": 45
+    "lastUpdated": "2026-12-11",
+    "dataVersion": 46
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -497,8 +497,8 @@
     {
       "group_zh": "主持项目",
       "group_en": "As PI",
-      "name_zh": "中共安徽省委宣传部 · 省高层次人才项目",
-      "name_en": "Anhui High-Level Talent Program",
+      "name_zh": "中共安徽省委宣传部 · 省高层次人才项目（DT2600001475）",
+      "name_en": "Anhui High-Level Talent Program (DT2600001475)",
       "meta_zh": "2026.07–2029.07 · 40万元",
       "meta_en": "2026.07–2029.07 · 400K CNY",
       "badge_zh": "主持",
