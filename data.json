@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11",
-    "dataVersion": 46
+    "lastUpdated": "2026-12-14",
+    "dataVersion": 47
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -778,6 +778,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12",
+      "title_zh": "安徽中医药大学联合合肥天使儿童医院召开多动症（ADHD）课题科研伦理论证审查交流会",
+      "title_en": "AHTCM and Hefei Angel Children's Hospital hold ethics review meeting on ADHD research",
+      "link": "https://mp.weixin.qq.com/s/IJr1jC4Nd-vTukwnot-k9w"
+    },
     {
       "date": "2026-11",
       "title_zh": "师生参加2026年弘道精神医学发展大会，关注脑机接口与神经调控的临床应用",
