@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14",
-    "dataVersion": 47
+    "lastUpdated": "2026-12-15",
+    "dataVersion": 48
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -32,8 +32,8 @@
     "name_en": "Rujing Zha",
     "title_zh": "校聘教授 · 硕士生导师",
     "title_en": "Professor · Master Supervisor",
-    "bio_zh": "查汝晶，博士，校聘教授，硕士生导师，入选省高层次人才项目。安徽中医药大学心理学系副主任，人文与国际教育交流学院学科与科研秘书，中国心理卫生协会神经调控与心理健康专业委员会总干事，亚洲物质滥用研究会心理治疗专委会副秘书长，中国药物滥用防治协会行为成瘾专委会常委，安徽省社科界青年学人导师，安徽省心理卫生协会认知行为治疗专委会常委，Discover Psychology、Discover Mental Health、PLOS Mental Health 编辑，安徽省心理健康教育学会理事。\n\n迄今以第一/通讯作者在 Molecular Psychiatry、Computers in Human Behavior、Journal of Behavioral Addictions、NeuroImage 等国际知名期刊发表 SCI/SSCI 论文 11 篇（其中中科院一区/Top 8 篇）。\n\n目前主持国家自然科学基金、教育部人文社会科学研究基金等多项科研项目。主要讲授《大学生心理健康教育》《网络心理学》《神经刺激技术与调控》《高级心理统计》等课程。指导研究生、本科生获国家奖学金，指导研究生获全国应用心理专业学位研究生实践技能大赛二等奖、安徽省中医药文化研究会学术年会论文一等奖、安徽省应用心理专业硕士技能竞赛特等奖，指导本科生获安徽省心理卫生协会学术年会应用心理案例赛道三等奖。",
-    "bio_en": "Rujing Zha, PhD, Professor and Master's supervisor at the School of Humanities and International Education Exchange, Anhui University of Chinese Medicine; selected for the Anhui provincial high-level talent program. Deputy Director of the Department of Psychology, Anhui University of Chinese Medicine; Academic secretary for discipline and research of the School. Secretary-General of the Neuromodulation and Mental Health Committee, Chinese Mental Health Association; Deputy Secretary-General of the Psychotherapy Committee, Asian Association for Substance Abuse Research; Standing Member of the Behavioral Addiction Committee, Chinese Association of Drug Abuse Prevention and Treatment; editorial board member of Discover Psychology, Discover Mental Health and PLOS Mental Health.\n\n As first or corresponding author, 11 SCI/SSCI papers have been published in journals including Molecular Psychiatry, Computers in Human Behavior, Journal of Behavioral Addictions and NeuroImage (8 in CAS Q1/Top). Current PI of projects funded by the National Natural Science Foundation of China and the Ministry of Education.\n\n Teaches Mental Health Education for College Students, Cyberpsychology, Neurostimulation Technology and Modulation, and Advanced Psychological Statistics. Supervised students have received national scholarships and multiple national and provincial research awards.",
+    "bio_zh": "查汝晶，博士，校聘教授，硕士生导师，入选省高层次人才项目。安徽中医药大学心理学系副主任，中国心理卫生协会神经调控与心理健康专业委员会总干事，亚洲物质滥用研究会心理治疗专委会副秘书长，中国药物滥用防治协会行为成瘾专委会常委，安徽省社科界青年学人导师，安徽省心理卫生协会认知行为治疗专委会常委，Discover Psychology、Discover Mental Health、PLOS Mental Health 编辑，安徽省心理健康教育学会理事。\n\n迄今以第一/通讯作者在 Molecular Psychiatry、Computers in Human Behavior、Journal of Behavioral Addictions、NeuroImage 等国际知名期刊发表 SCI/SSCI 论文 11 篇（其中中科院一区/Top 8 篇）。\n\n目前主持国家自然科学基金、教育部人文社会科学研究基金等多项科研项目。主要讲授《大学生心理健康教育》《网络心理学》《神经刺激技术与调控》《高级心理统计》等课程。指导研究生、本科生获国家奖学金，指导研究生获全国应用心理专业学位研究生实践技能大赛一等奖、二等奖、安徽省中医药文化研究会学术年会论文一等奖、安徽省应用心理专业硕士技能竞赛特等奖，指导本科生获安徽省心理卫生协会学术年会应用心理案例赛道三等奖。",
+    "bio_en": "Rujing Zha, PhD, Professor and Master's supervisor at the School of Humanities and International Education Exchange, Anhui University of Chinese Medicine; selected for the Anhui provincial high-level talent program. Deputy Director of the Department of Psychology, Anhui University of Chinese Medicine. Secretary-General of the Neuromodulation and Mental Health Committee, Chinese Mental Health Association; Deputy Secretary-General of the Psychotherapy Committee, Asian Association for Substance Abuse Research; Standing Member of the Behavioral Addiction Committee, Chinese Association of Drug Abuse Prevention and Treatment; editorial board member of Discover Psychology, Discover Mental Health and PLOS Mental Health.\n\n As first or corresponding author, 11 SCI/SSCI papers have been published in journals including Molecular Psychiatry, Computers in Human Behavior, Journal of Behavioral Addictions and NeuroImage (8 in CAS Q1/Top). Current PI of projects funded by the National Natural Science Foundation of China and the Ministry of Education.\n\n Teaches Mental Health Education for College Students, Cyberpsychology, Neurostimulation Technology and Modulation, and Advanced Psychological Statistics. Supervised students have received national scholarships and multiple national and provincial research awards.",
     "tags_zh": [
       "硕士生导师",
       "中医心理物理干预",
@@ -1075,6 +1075,13 @@
           "who_en": "Yufei Yu",
           "what_zh": "安徽省中医药文化研究会学术年会论文 一等奖",
           "what_en": "First Prize, Annual Meeting Paper Award, Anhui Association for TCM Culture Research"
+        },
+        {
+          "date": "2025",
+          "who": "俞宇菲",
+          "who_en": "Yufei Yu",
+          "what_zh": "全国应用心理专业学位研究生实践技能大赛 一等奖",
+          "what_en": "First Prize, National Practical Skills Competition for Professional Master's Students in Applied Psychology"
         },
         {
           "date": "2025",
