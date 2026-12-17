@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15",
-    "dataVersion": 48
+    "lastUpdated": "2026-12-17",
+    "dataVersion": 49
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -780,6 +780,12 @@
   "news": [
     {
       "date": "2026-12",
+      "title_zh": "我校首次获得全国应用心理专业学位研究生实践技能展示活动一等奖",
+      "title_en": "AHTCM wins its first First Prize at the National Applied Psychology Master's Practical Skills Showcase",
+      "link": "https://www.ahtcm.edu.cn/info/1731/655001.htm"
+    },
+    {
+      "date": "2026-12",
       "title_zh": "安徽中医药大学联合合肥天使儿童医院召开多动症（ADHD）课题科研伦理论证审查交流会",
       "title_en": "AHTCM and Hefei Angel Children's Hospital hold ethics review meeting on ADHD research",
       "link": "https://mp.weixin.qq.com/s/IJr1jC4Nd-vTukwnot-k9w"
@@ -1078,8 +1084,8 @@
         },
         {
           "date": "2025",
-          "who": "俞宇菲",
-          "who_en": "Yufei Yu",
+          "who": "俞宇菲、许卓恒",
+          "who_en": "Yufei Yu, Zhuoheng Xu",
           "what_zh": "全国应用心理专业学位研究生实践技能大赛 一等奖",
           "what_en": "First Prize, National Practical Skills Competition for Professional Master's Students in Applied Psychology"
         },
