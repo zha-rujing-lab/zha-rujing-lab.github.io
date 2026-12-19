@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18",
-    "dataVersion": 51
+    "lastUpdated": "2026-12-19",
+    "dataVersion": 57
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -278,6 +278,15 @@
       "grade": "2025"
     },
     {
+      "name": "乐姝瑜",
+      "name_en": "Shuyu Le",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "非侵入性神经调控与临床干预",
+      "research_en": "Non-invasive neuromodulation and clinical intervention",
+      "photo": "images/members/shuyu-le.jpg"
+    },
+    {
       "name": "刘科研",
       "name_en": "Keyan Liu",
       "role_zh": "本科生",
@@ -428,6 +437,15 @@
       "grade": "2025"
     },
     {
+      "name": "楚欣宜",
+      "name_en": "Xinyi Chu",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "鼻喷催产素调节情绪—控制环路的功能连接优化抑制控制能力研究",
+      "research_en": "Intranasal oxytocin modulating emotion–control circuit connectivity to optimize inhibitory control",
+      "photo": "images/members/xinyi-chu.jpg"
+    },
+    {
       "name": "郭爱琳",
       "name_en": "Ailin Guo",
       "role_zh": "本科生",
@@ -438,6 +456,33 @@
       "grade": "2026"
     },
     {
+      "name": "姜晨",
+      "name_en": "Chen Jiang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "手机成瘾者对手机线索的注意偏向及耳穴干预效果；社会心理学",
+      "research_en": "Attentional bias to phone-related cues in smartphone addiction and the effects of auricular acupoint stimulation; social psychology",
+      "photo": "images/members/chen-jiang.jpg"
+    },
+    {
+      "name": "蒋羽帆",
+      "name_en": "Yufan Jiang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "艺术干预下青少年无活力感与情绪冲动的变化及对学业成绩的作用机制",
+      "research_en": "Effects of art-based intervention on adolescents' sense of vitality and emotional impulsivity, and the mechanisms underlying academic performance",
+      "photo": "images/members/yufan-jiang.jpg"
+    },
+    {
+      "name": "刘丹丹",
+      "name_en": "Dandan Liu",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "医学影像技术；AI 与智能影像",
+      "research_en": "Medical imaging technology; AI and intelligent imaging",
+      "photo": "images/members/dandan-liu.jpg"
+    },
+    {
       "name": "宋振涛",
       "name_en": "Zhentao Song",
       "role_zh": "本科生",
@@ -446,6 +491,15 @@
       "research_en": "Investigative Psychology; Criminal Psychology",
       "photo": "images/members/song-zhentao.jpg",
       "grade": "2026"
+    },
+    {
+      "name": "唐焕",
+      "name_en": "Huan Tang",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "探究中医经皮耳穴迷走神经刺激结合心理物理干预，对成瘾、注意缺陷与多动障碍等精神类疾病的调控作用",
+      "research_en": "taVNS combined with psychophysical intervention for addiction, ADHD and other psychiatric disorders",
+      "photo": "images/members/huan-tang.jpg"
     },
     {
       "name": "姚锦程",
