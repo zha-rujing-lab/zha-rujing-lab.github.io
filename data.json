@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastUpdated": "2026-12-22",
-    "dataVersion": 59
+    "dataVersion": 60
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -129,15 +129,6 @@
       "photo": "images/members/xu-zhuoheng.jpg"
     },
     {
-      "name": "魏晓桐",
-      "name_en": "Xiaotong Wei",
-      "role_zh": "研究生",
-      "role_en": "Graduate Student",
-      "research_zh": "脑电",
-      "research_en": "EEG",
-      "photo": "images/members/xiaotong-wei.jpg"
-    },
-    {
       "name": "刘聪",
       "name_en": "Cong Liu",
       "role_zh": "研究生",
@@ -145,6 +136,15 @@
       "research_zh": "中医文化学",
       "research_en": "TCM Culture",
       "photo": "images/members/liu-cong.jpg"
+    },
+    {
+      "name": "魏晓桐",
+      "name_en": "Xiaotong Wei",
+      "role_zh": "研究生",
+      "role_en": "Graduate Student",
+      "research_zh": "脑电",
+      "research_en": "EEG",
+      "photo": "images/members/xiaotong-wei.jpg"
     },
     {
       "name": "刘沁馨",
