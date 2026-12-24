@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22",
-    "dataVersion": 62
+    "lastUpdated": "2026-12-24",
+    "dataVersion": 64
   },
   "brand": {
     "slogan_zh": "以中医智慧，解心灵之结",
@@ -336,6 +336,15 @@
       "grade": "2025"
     },
     {
+      "name": "苏欣瑜",
+      "name_en": "Xinyu Su",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "耳穴迷走神经刺激对大学生焦虑情绪及认知控制功能的干预初探——基于近红外脑成像技术",
+      "research_en": "taVNS for anxiety and cognitive control in college students: a fNIRS study",
+      "photo": "images/members/xinyu-su.jpg"
+    },
+    {
       "name": "孙安祥",
       "name_en": "Anxiang Sun",
       "role_zh": "本科生",
@@ -444,6 +453,15 @@
       "research_en": "BCI-driven individualized dynamic monitoring of depression and construction of an auricular neuromodulation protocol",
       "photo": "images/members/zhou-hao.jpg",
       "grade": "2025"
+    },
+    {
+      "name": "陈可嘉",
+      "name_en": "Kejia Chen",
+      "role_zh": "本科生",
+      "role_en": "Undergraduate",
+      "research_zh": "经颅磁刺激调控手机成瘾者抑制控制的事件相关电位研究；犯罪心理学",
+      "research_en": "TMS modulation of inhibitory control in smartphone addiction: an ERP study; criminal psychology",
+      "photo": "images/members/kejia-chen.jpg"
     },
     {
       "name": "楚欣宜",
